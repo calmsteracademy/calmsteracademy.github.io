@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Class 5",
+    "subjects": [
+      {
+        "name": "Maths Mela",
+        "url": "https://www.youtube.com/playlist?list=PLQpaoFDfpnIwVkmqsUO2UoeyZPcGWcTZV",
+        "chapters": []
+      },
+      {
+        "name": "English",
+        "url": "https://www.youtube.com/playlist?list=PLQpaoFDfpnIxwoZ-RXB0qTzzF-m9ub0Q4",
+        "chapters": []
+      },
+      {
+        "name": "The World Around Us (EVS)",
+        "url": "https://www.youtube.com/playlist?list=PLQpaoFDfpnIyYdWS2n6ITd9c1ZqblLCq6",
+        "chapters": []
+      },
+      {
+        "name": "Veena Hindi",
+        "url": "https://www.youtube.com/playlist?list=PLQpaoFDfpnIyWjrAzGzZviz4X20caxeUo",
+        "chapters": []
+      }
+    ]
+  },
+  {
+    "name": "Class 6",
+    "subjects": []
+  }
+]
