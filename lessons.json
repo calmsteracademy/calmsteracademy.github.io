@@ -3,29 +3,45 @@
     "name": "Class 5",
     "subjects": [
       {
-        "name": "Maths Mela",
+        "name": "Maths",
         "url": "https://www.youtube.com/playlist?list=PLQpaoFDfpnIwVkmqsUO2UoeyZPcGWcTZV",
+        "bookName": "Maths Mela",
+        "cover": "images/cover-1332416135-2060485029.webp",
         "chapters": []
       },
       {
         "name": "English",
         "url": "https://www.youtube.com/playlist?list=PLQpaoFDfpnIxwoZ-RXB0qTzzF-m9ub0Q4",
+        "bookName": "Santoor",
+        "cover": "images/cover-2567468230-1406935806.webp",
         "chapters": []
       },
       {
-        "name": "The World Around Us (EVS)",
+        "name": "The World Around Us (TWAU/EVS)",
         "url": "https://www.youtube.com/playlist?list=PLQpaoFDfpnIyYdWS2n6ITd9c1ZqblLCq6",
+        "bookName": "Our Wondrous World",
+        "cover": "images/cover-2095597561-1569352643.webp",
         "chapters": []
       },
       {
-        "name": "Veena Hindi",
+        "name": "Hindi",
         "url": "https://www.youtube.com/playlist?list=PLQpaoFDfpnIyWjrAzGzZviz4X20caxeUo",
+        "bookName": "Veena",
+        "cover": "images/cover-1113127695-1457237950.webp",
         "chapters": []
       }
     ]
   },
   {
     "name": "Class 6",
-    "subjects": []
+    "subjects": [
+      {
+        "name": "Maths",
+        "url": "https://www.youtube.com/playlist?list=PLSwfZUEfkoWY",
+        "bookName": "Ganita Prakash",
+        "cover": "images/cover-1261845420-2748809751.webp",
+        "chapters": []
+      }
+    ]
   }
 ]
